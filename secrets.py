@@ -1,0 +1,5 @@
+WIFI_SSID = ""
+WIFI_PASSWORD = ""
+WIFI_COUNTRY = "CA"
+
+MENU_API_KEY = ""
